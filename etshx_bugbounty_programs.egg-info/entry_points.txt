@@ -1,0 +1,2 @@
+[console_scripts]
+etshx-bugbounty = etshx_bugbounty.cli:app
