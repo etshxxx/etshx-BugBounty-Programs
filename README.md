@@ -1,1 +1,0 @@
-# etshx-BugBounty-Programs
